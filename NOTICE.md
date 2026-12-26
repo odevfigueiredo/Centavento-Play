@@ -37,6 +37,10 @@ Em 22/12/2026 foram revistos o modelo de acesso, a conta Google, os backups,
 o Smart Sync, a tipografia, as transições e a apresentação das licenças.
 A distribuição padrão é separada da integração opcional com a loja.
 
+Em 26/12/2026 foram ajustados o cartão e a seleção do gráfico de pizza e
+incluídos o serviço de autenticação e validação para Cloudflare Workers,
+os testes da versão 1.0 (17) e os avisos da variante Google Play Billing.
+
 ## Créditos da obra original
 
 Centavento é um trabalho derivado do Cashew, de James Kokoska e colaboradores.
