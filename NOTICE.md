@@ -45,6 +45,11 @@ Em 27/12/2026 foram atualizados a tela de planos para telas estreitas,
 o aviso de teste de licença, o estado das ofertas e a persistência da
 desconexão do Drive no Android. O nome de versão continua 1.0 (código 18).
 
+Em 27/12/2026 a edição 1.0 de teste fechado (código 19) passou a excluir
+os SDKs de cobrança e a conexão ao serviço de contas. Permite experimentar
+os planos localmente e exportar cópias pelo seletor do Android. Foram
+incluídos testes de interface e conferências de dependências e do AAB.
+
 ## Créditos da obra original
 
 Centavento é um trabalho derivado do Cashew, de James Kokoska e colaboradores.
