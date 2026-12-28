@@ -45,6 +45,11 @@ Em 27/12/2026 foram atualizados a tela de planos para telas estreitas,
 o aviso de teste de licença, o estado das ofertas e a persistência da
 desconexão do Drive no Android. O nome de versão continua 1.0 (código 18).
 
+Em 27 e 28/12/2026, a Figueiredo Motion preparou a candidata 1.0 (19).
+As alterações abrangem o acesso de revisão, a reconexão da conta do Drive,
+a conferência do catálogo antes do pagamento e a separação da validação
+de recibos internos e comerciais. A fonte está disponível para inspeção.
+
 ## Créditos da obra original
 
 Centavento é um trabalho derivado do Cashew, de James Kokoska e colaboradores.

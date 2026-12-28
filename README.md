@@ -12,6 +12,14 @@ Documentação e arquivos correspondentes às edições Android do Centavento. A
 
 A fonte inclui os recursos do Plus e os scripts de compilação. Consulte `Centavento/docs/FONTE_ANDROID.md` e `Centavento/COMPILACAO.json` dentro do ZIP. Cada versão recebe um arquivo próprio.
 
+## Versão em preparação
+
+A [fonte da versão candidata 1.0 (19)](https://raw.githubusercontent.com/odevfigueiredo/Centavento-Play/main/fontes/Centavento-Play-1.0-19-Billing-fonte.zip) inclui a configuração de cobrança pelo Google Play, o verificador de compras e as alterações de conexão com o Drive. A versão 19 ainda não foi distribuída. A revisão das licenças dos SDKs continua em andamento. O ZIP contém o código para compilação e não inclui os binários dos SDKs de cobrança.
+
+SHA-256 do ZIP da candidata 19
+
+`9bb329d1e98566351fa7d5e7c09e2868c0b6a5272807da367305ab8e7c0b7e35`
+
 ## Licenciamento
 
 O Centavento deriva do Cashew. Consulte os [avisos de autoria e modificações](NOTICE.md) e a [GNU GPLv3](LICENSE). Os componentes externos conservam suas respectivas licenças.
