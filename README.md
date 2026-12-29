@@ -2,10 +2,14 @@
 
 Figueiredo Motion · [Suporte](mailto:figueiredomotion@gmail.com)
 
-Documentação e arquivos correspondentes às edições Android do Centavento. As edições 19 e 20 usam o verificador de produção no teste fechado. As edições 17, 18 e 21 destinam-se ao teste interno e aceitam somente recibos de teste. A versão 1.0 (16) é um rascunho de catálogo sem vendas ou distribuição ao público.
+Documentação e arquivos correspondentes às edições Android do Centavento. As edições 19, 20 e 22 usam o verificador de produção no teste fechado. As edições 17, 18, 21 e 23 destinam-se ao teste interno e aceitam somente recibos de teste. A versão 1.0 (16) é um rascunho de catálogo sem vendas ou distribuição ao público.
 
 - [Política de privacidade](https://odevfigueiredo.github.io/Centavento-Play/privacidade.html)
 - [Exclusão de conta e dados](https://odevfigueiredo.github.io/Centavento-Play/exclusao.html)
+- [Código 1.0 (22) · teste fechado](https://raw.githubusercontent.com/odevfigueiredo/Centavento-Play/main/fontes/Centavento-Play-1.0-22-Billing-fonte.zip)
+  SHA-256 `dd7ea98f0aabaeb54865f78081ed749e483b4f8ee606133b55772d5ff3aeff1d`
+- [Código 1.0 (23) · teste interno](https://raw.githubusercontent.com/odevfigueiredo/Centavento-Play/main/fontes/Centavento-Play-1.0-23-Billing-Interno-fonte.zip)
+  SHA-256 `a1f063714914d168da7d7178575226e91f09c4f39504be65a45f8e695ff67d61`
 - [Fonte completa da versão 1.0 (20) · teste fechado](https://raw.githubusercontent.com/odevfigueiredo/Centavento-Play/main/fontes/Centavento-Play-1.0-20-Billing-fonte.zip)
   SHA-256 `cc18b94cb7ae9871e09d4d6f544ade351462566f3be16cc76f70524b4778077f`
 - [Fonte completa da versão 1.0 (21) · teste interno](https://raw.githubusercontent.com/odevfigueiredo/Centavento-Play/main/fontes/Centavento-Play-1.0-21-Billing-Interno-fonte.zip)
@@ -20,8 +24,10 @@ A fonte inclui os recursos do Plus e os scripts de compilação. Consulte `Centa
 
 ## Atualização da conexão
 
-As edições 20 e 21 usam os novos endereços do Centavento para a conta, o backup no Google Drive e a verificação do Plus. Ao receber a atualização pelo Google Play, instale-a sem desinstalar o app e entre novamente com a mesma conta Google. Os arquivos das edições anteriores permanecem disponíveis para consulta.
+A partir do código 20, as edições usam os novos endereços do Centavento para a conta, o backup no Google Drive e a verificação do Plus. Ao receber a atualização pelo Google Play, instale-a sem desinstalar o app e entre novamente com a mesma conta Google. Os arquivos das edições anteriores permanecem disponíveis para consulta.
 
 ## Licenciamento
+
+A compatibilidade das licenças dos SDKs de cobrança com a GPLv3 continua em avaliação.
 
 O Centavento deriva do Cashew. Consulte os [avisos de autoria e modificações](NOTICE.md) e a [GNU GPLv3](LICENSE). Os componentes externos conservam suas respectivas licenças.
