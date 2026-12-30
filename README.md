@@ -2,10 +2,12 @@
 
 Figueiredo Motion · [Suporte](mailto:figueiredomotion@gmail.com)
 
-Documentação e arquivos correspondentes às edições Android do Centavento. As edições 19, 20, 22, 24 e 26 usam o verificador de produção no teste fechado. As edições 17, 18, 21, 23, 25 e 27 destinam-se ao teste interno e aceitam somente recibos de teste. A versão 1.0 (16) é um rascunho de catálogo sem vendas ou distribuição ao público.
+Documentação e arquivos correspondentes às edições Android do Centavento. As edições 19, 20, 22, 24, 26 e 28 usam o verificador de produção no teste fechado. As edições 17, 18, 21, 23, 25 e 27 destinam-se ao teste interno e aceitam somente recibos de teste. A versão 1.0 (16) é um rascunho de catálogo sem vendas ou distribuição ao público.
 
 - [Política de privacidade](https://odevfigueiredo.github.io/Centavento-Play/privacidade.html)
 - [Exclusão de conta e dados](https://odevfigueiredo.github.io/Centavento-Play/exclusao.html)
+- [Código 1.0 (28) · teste fechado](https://raw.githubusercontent.com/odevfigueiredo/Centavento-Play/main/fontes/Centavento-Play-1.0-28-Billing-fonte.zip)
+  SHA-256 `152275131437af89d4ad158dd7c794e20d587ac9413cc8781b61dea23a37cc56`
 - [Código 1.0 (26) · teste fechado](https://raw.githubusercontent.com/odevfigueiredo/Centavento-Play/main/fontes/Centavento-Play-1.0-26-Billing-fonte.zip)
   SHA-256 `11898b80e6baadcd33c0f08df3af2f86d652985408508f176a79d2d7d729d4cd`
 - [Código 1.0 (27) · teste interno](https://raw.githubusercontent.com/odevfigueiredo/Centavento-Play/main/fontes/Centavento-Play-1.0-27-Billing-Interno-fonte.zip)
