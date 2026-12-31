@@ -1,5 +1,12 @@
 # Centavento para Android
 
+> [!IMPORTANT]
+> **Repositório arquivado.** O desenvolvimento continua no [repositório público Centavento](https://github.com/odevfigueiredo/Centavento).
+>
+> Consulte a [pasta `play/`](https://github.com/odevfigueiredo/Centavento/tree/main/play) para acessar a documentação e o código-fonte das novas versões. A [página de ajuda](https://odevfigueiredo.github.io/Centavento/) reúne as informações de suporte, privacidade e exclusão de dados.
+>
+> Mantemos as páginas e os downloads abaixo nos endereços originais para quem usa versões anteriores do aplicativo.
+
 Figueiredo Motion · [Suporte](mailto:figueiredomotion@gmail.com)
 
 Documentação e arquivos correspondentes às edições Android do Centavento. As edições 19, 20, 22, 24, 26, 28 e 29 usam o verificador de produção no teste fechado. As edições 17, 18, 21, 23, 25 e 27 destinam-se ao teste interno e aceitam somente recibos de teste. A versão 1.0 (16) é um rascunho de catálogo sem vendas ou distribuição ao público.
